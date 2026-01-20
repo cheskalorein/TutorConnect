@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56475433620",
+    "project_id": "tutor-connect-capstone",
+    "storage_bucket": "tutor-connect-capstone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56475433620:android:0a654aeb4ab2995be39281",
+        "android_client_info": {
+          "package_name": "com.example.mobile_tutor_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS1OGSxTfXVZnLnARubxEeFQ8EnjcGrNU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
